@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ориента — профориентация для подростков в формате игрового квеста</title>
+    <meta
+      name="description"
+      content="Ориента — профориентация для подростков в формате игрового квеста. Помогаем выбрать направление без скучных тестов, давления и случайных решений."
+    />
+    <meta
+      name="keywords"
+      content="Ориента, профориентация подростков, Telegram бот, выбор профессии, профессиональный архетип, RPG-квест"
+    />
+    <meta name="theme-color" content="#f3ead8" />
+    <meta property="og:title" content="Ориента — профориентация для подростков в формате игрового квеста" />
+    <meta
+      property="og:description"
+      content="Подросток проходит игровой квест, а система помогает собрать понятную картину сильных сторон, интересов и карьерного направления."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Ориента",
+        "description": "Геймифицированная AI-экосистема профориентации для подростков.",
+        "knowsAbout": [
+          "EdTech",
+          "Профориентация подростков",
+          "Искусственный интеллект",
+          "Геймификация образования"
+        ],
+        "member": [
+          {
+            "@type": "Person",
+            "name": "Максим Стативко",
+            "jobTitle": "CEO"
+          },
+          {
+            "@type": "Person",
+            "name": "Даниил Борисов",
+            "jobTitle": "Академический директор и эксперт по профориентации"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="Ориента">
+          <span class="brand-mark">
+            <img src="./assets/hat.jpeg" alt="Логотип Ориенты" />
+          </span>
+          <span class="brand-copy">
+            <strong>Ориента</strong>
+            <small>Профориентация для подростков</small>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Навигация">
+          <a href="#problem">Проблема</a>
+          <a href="#path">Как работает</a>
+          <a href="#guide">Гайд</a>
+          <a href="#team">Команда</a>
+          <a href="#results">Результаты</a>
+        </nav>
+
+        <a class="button button-ghost" href="https://t.me/mir_orienta_bot" target="_blank" rel="noreferrer">
+          Пройти тест в Telegram
+        </a>
+      </header>
+
+      <main id="top">
+        <section class="hero reveal">
+          <div class="hero-copy">
+            <p class="eyebrow">Геймифицированная профориентация для подростков</p>
+            <h1>Помогаем подростку выбрать направление без скучных тестов и давления</h1>
+            <p class="hero-text">
+              <strong>Мир Ориента</strong> превращает сложный разговор о будущем в понятный и
+              вовлекающий путь. Подросток проходит игровой квест, а родители получают не
+              формальный тест, а глубокий разбор сильных сторон, интересов и возможных
+              профессиональных направлений.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="https://t.me/mir_orienta_bot" target="_blank" rel="noreferrer">
+                Узнать свой Архетип
+              </a>
+              <a class="button button-secondary" href="#path">Посмотреть путь пользователя</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-art">
+              <img
+                src="./assets/party.png"
+                alt="Персонажи мира Ориенты: эльф, рыцарь, орк и мудрый герой"
+              />
+            </div>
+
+          </div>
+        </section>
+
+        <section class="metrics reveal" aria-label="Ключевые показатели">
+          <article class="metric">
+            <span class="metric-value">5 минут</span>
+            <p>занимает первый шаг в Telegram-боте, чтобы получить базовый Архетип</p>
+          </article>
+          <article class="metric">
+            <span class="metric-value">5 этапов</span>
+            <p>в основном игровом квесте, где по ходу прохождения уточняется профиль подростка</p>
+          </article>
+          <article class="metric">
+            <span class="metric-value">8 лет</span>
+            <p>экспертизы команды в образовании и профориентации подростков</p>
+          </article>
+          <article class="metric">
+            <span class="metric-value">2 500+</span>
+            <p>учеников прошли через программы, на которых строилась и обкатывалась методология</p>
+          </article>
+        </section>
+
+        <section class="section problem reveal" id="problem">
+          <div class="section-heading">
+            <p class="eyebrow">Проблема</p>
+            <h2>Классическая профориентация сломана</h2>
+            <p>
+              Ребенок часами сидит в телефоне, ничего не хочет, а на вопросы о будущем отвечает
+              «не знаю». Обычные тесты вызывают скуку, ответы даются наугад, а семья получает
+              размытый результат без реального понимания, куда двигаться дальше.
+            </p>
+          </div>
+
+          <div class="problem-grid">
+            <article class="info-card">
+              <h3>Скучные анкеты не дают точности</h3>
+              <p>
+                Подростки быстро устают от длинных вопросов и часто отвечают формально, чтобы
+                поскорее закончить тест.
+              </p>
+            </article>
+
+            <article class="info-card">
+              <h3>Выбор профессии превращается в стресс</h3>
+              <p>
+                Родители тревожатся, подросток закрывается, а решение о будущем откладывается
+                до момента, когда времени почти не остается.
+              </p>
+            </article>
+
+            <article class="info-card">
+              <h3>Цена ошибки слишком высокая</h3>
+              <p>
+                Неверный ВУЗ или направление могут привести к выгоранию, потере мотивации и
+                отказу от учебы уже на первых курсах.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section path reveal" id="path">
+          <div class="section-heading">
+            <p class="eyebrow">Путь клиента</p>
+            <h2>4 комфортных шага к уверенному будущему</h2>
+            <p>
+              Мы разбили сложный процесс выбора профессии на понятную лестницу, в которой
+              подростку интересно идти дальше, а родителю легко видеть ценность на каждом этапе.
+            </p>
+          </div>
+
+          <div class="steps">
+            <article class="step-card">
+              <span class="step-index">Шаг 1</span>
+              <h3>Короткий тест Архетипа</h3>
+              <p>
+                За 5 минут в Telegram-боте подросток узнает свой базовый Профессиональный
+                Архетип. Быстро, интересно и бесплатно.
+              </p>
+            </article>
+
+            <article class="step-card">
+              <span class="step-index">Шаг 2</span>
+              <h3>Расширенный гайд-стратегия</h3>
+              <p>
+                Подробный PDF-разбор: суперсила, теневая сторона, топ профессий, black-list
+                направлений, карта зарплат и яркие референсы по архетипу.
+              </p>
+            </article>
+
+            <article class="step-card">
+              <span class="step-index">Шаг 3</span>
+              <h3>Полноценный AI-курс-квест</h3>
+              <p>
+                Основной продукт устроен как RPG-игра из 5 этапов, где видеоуроки и
+                интерактивные задания сочетаются с глубокой AI-аналитикой каждого выбора.
+              </p>
+            </article>
+
+            <article class="step-card">
+              <span class="step-index">Шаг 4</span>
+              <h3>Личная консультация с экспертом</h3>
+              <p>
+                На основе отчета ИИ профориентолог помогает перевести выводы в конкретный трек:
+                ВУЗы, предметы ЕГЭ и пошаговый план поступления.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section mechanics reveal">
+          <div class="mechanics-panel">
+            <div class="mechanics-copy">
+              <p class="eyebrow">Главная фишка</p>
+              <h2>Подросток не заполняет унылую анкету. Он играет, а ИИ в фоне считывает паттерны выбора.</h2>
+              <p>
+                На протяжении всего курса искусственный интеллект собирает ответы, решения,
+                предпочтения и логику прохождения. В финале все это сводится в персональную
+                <strong>Профкарту личности</strong>: сильные стороны, интересы, ценности и
+                карьерные ориентиры.
+              </p>
+            </div>
+
+            <div class="quest-card">
+              <div class="quest-topline">
+                <span>RPG-квест</span>
+                <span>5 игровых этапов</span>
+              </div>
+
+              <div class="quest-stages">
+                <div class="quest-stage">
+                  <strong>01</strong>
+                  <span>Вход в игровой мир и первые решения</span>
+                </div>
+                <div class="quest-stage">
+                  <strong>02</strong>
+                  <span>Задания на интересы, мотивацию и тип мышления</span>
+                </div>
+                <div class="quest-stage">
+                  <strong>03</strong>
+                  <span>Выборы в сюжетных сценариях и мини-играх</span>
+                </div>
+                <div class="quest-stage">
+                  <strong>04</strong>
+                  <span>Сопоставление поведения с профориентационными моделями</span>
+                </div>
+                <div class="quest-stage">
+                  <strong>05</strong>
+                  <span>Финальная AI-сборка профиля и персональной стратегии</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section guide reveal" id="guide">
+          <div class="section-heading">
+            <p class="eyebrow">После первого шага</p>
+            <h2>Что подросток и родитель узнают после теста</h2>
+            <p>
+              После первого касания в Telegram-боте можно перейти к более глубокому разбору и
+              получить понятные ориентиры, которые помогают двигаться дальше без гаданий.
+            </p>
+          </div>
+
+          <div class="guide-grid">
+            <article class="guide-item">
+              <span>⚡</span>
+              <div>
+                <h3>Сильные стороны</h3>
+                <p>В чем подросток естественно силен и какие качества стоит развивать в первую очередь.</p>
+              </div>
+            </article>
+            <article class="guide-item">
+              <span>🧭</span>
+              <div>
+                <h3>Подходящие направления</h3>
+                <p>Какие сферы, роли и профессии больше всего откликаются этому типу личности.</p>
+              </div>
+            </article>
+            <article class="guide-item">
+              <span>⛔</span>
+              <div>
+                <h3>Зоны риска</h3>
+                <p>Какие направления могут не подойти и где подросток с большей вероятностью быстро выгорит.</p>
+              </div>
+            </article>
+            <article class="guide-item">
+              <span>🎓</span>
+              <div>
+                <h3>Следующий маршрут</h3>
+                <p>На что обратить внимание дальше: выбор профиля, направления обучения и поступления.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="guide-cta">
+            <a class="button button-primary" href="https://t.me/mir_orienta_bot" target="_blank" rel="noreferrer">
+              Пройти тест в Telegram
+            </a>
+          </div>
+        </section>
+
+        <section class="section advantage reveal" id="advantage">
+          <div class="section-heading">
+            <p class="eyebrow">Почему мы вне конкуренции</p>
+            <h2>Для ребенка это игра, для родителей — глубокий анализ</h2>
+          </div>
+
+          <div class="advantage-grid">
+            <article class="feature-card">
+              <h3>ИИ + скрытая диагностика</h3>
+              <p>
+                Подросток не чувствует себя на приеме у психолога. Он проходит увлекательный
+                квест, а нейросеть в фоне формирует его психологический и профессиональный профиль.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <h3>Гибридный формат</h3>
+              <p>
+                В основе не только технология, но и сильная образовательная база: опыт работы с
+                подростками, валидные методики и живая экспертная интерпретация.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <h3>Снятие сопротивления</h3>
+              <p>
+                Язык игры снижает напряжение и повышает вовлеченность, поэтому диагностика
+                становится глубже и честнее, чем в классических тестах.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section team reveal" id="team">
+          <div class="section-heading">
+            <p class="eyebrow">Команда</p>
+            <h2>Кто стоит за «Ориентой»</h2>
+          </div>
+
+          <div class="team-grid">
+            <article class="team-card founder">
+              <div class="team-role">CEO / Product Lead</div>
+              <h3>Максим Стативко</h3>
+              <p>
+                Молодой предприниматель с опытом в запуске и развитии разных проектов.
+                Работал на стыке продаж, продвижения и продукта, собирал команды и выстраивал
+                процессы. Создавал приложение.
+              </p>
+              <p>
+                В «Ориенте» отвечает за развитие продукта, сборку команды программистов и
+                превращение идеи в понятный и масштабируемый цифровой проект.
+              </p>
+            </article>
+
+            <article class="team-card expert">
+              <div class="team-role">Академическая часть / Профориентация</div>
+              <h3>Даниил Борисов</h3>
+              <p>
+                Академический директор детской бизнес-школы «Новатория» и эксперт по
+                профориентации подростков. 8 лет практического опыта в сфере образования.
+              </p>
+              <p>
+                Более 2 500 подростков прошли через авторские программы, на основе которых
+                постепенно формировалась методология работы. В проекте Даниил отвечает за
+                образовательную архитектуру, профориентационную логику и качество интерпретации результатов.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section results reveal" id="results">
+          <div class="section-heading">
+            <p class="eyebrow">Результаты и база</p>
+            <h2>У проекта уже есть подтверждение интереса и сильная экспертная опора</h2>
+          </div>
+
+          <div class="results-grid">
+            <article class="result-card highlight">
+              <span class="result-value">21.7%</span>
+              <h3>Конверсия первого тестового запуска</h3>
+              <p>
+                Подростки сами хотели проходить механику дальше и получать разбор. Это сильный
+                сигнал, что формат действительно вовлекает аудиторию.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section final-cta reveal" id="cta">
+          <div class="cta-panel">
+            <div class="cta-copy">
+              <p class="eyebrow">Финальный призыв</p>
+              <h2>Хватит гадать. Сделай первый шаг прямо сейчас.</h2>
+              <p>
+                Узнай сильные стороны подростка, его Профессиональный Архетип и путь, который
+                действительно ему подходит. Нейросеть и эксперты «Ориенты» помогают найти
+                правильное направление без давления и стресса.
+              </p>
+            </div>
+
+            <div class="cta-actions">
+              <a class="button button-primary" href="https://t.me/mir_orienta_bot" target="_blank" rel="noreferrer">
+                Пройти тест в Telegram
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>Ориента • профориентация для подростков в формате игрового квеста</p>
+        <p><a href="https://t.me/mir_orienta_bot" target="_blank" rel="noreferrer">Открыть Telegram-бот</a></p>
+      </footer>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
